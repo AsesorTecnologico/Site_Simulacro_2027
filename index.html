@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulacros 2027 - Control de Balotario</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+<!-- ===== BARRA SUPERIOR ===== -->
+<div class="top-bar">
+  <a href="https://tu-enlace-principal.com" target="_blank" class="btn-destacado">
+    <span class="btn-icono">🚀</span>
+    <span class="btn-texto">
+      <span class="btn-titulo">SISTEMA PRINCIPAL</span>
+      <span class="btn-subtitulo">Acceder al panel completo</span>
+    </span>
+    <span class="btn-flecha">→</span>
+  </a>
+  <a href="https://drive.google.com/drive/folders/1B__f5Ar-VNepiBObmzWWYGJhuchif2cg?usp=drive_link" target="_blank" class="btn-secundario">
+    <span class="btn-icono">📁</span>
+    <span class="btn-texto">
+      <span class="btn-titulo">FORMATOS</span>
+      <span class="btn-subtitulo">Descargar plantillas</span>
+    </span>
+    <span class="btn-flecha">→</span>
+  </a>
+</div>
+
+  <header>
+    <h1>SIMULACROS 2027</h1>
+    <p>Seleccione el simulacro, el grado y la etapa para acceder a los enlaces</p>
+  </header>
+
+  <div class="selectors">
+    <!-- SIMULACRO -->
+    <div>
+      <div class="btn-group-label">1. SELECCIONE EL SIMULACRO</div>
+      <div class="btn-group" id="simulacro-group">
+        <button class="btn" onclick="selectSimulacro('SIMULACRO I')">Simulacro I</button>
+        <button class="btn" onclick="selectSimulacro('SIMULACRO II')">Simulacro II</button>
+        <button class="btn" onclick="selectSimulacro('SIMULACRO III')">Simulacro III</button>
+        <button class="btn" onclick="selectSimulacro('SIMULACRO IV')">Simulacro IV</button>
+      </div>
+    </div>
+
+    <!-- GRADO -->
+    <div id="grado-wrapper" style="display: none;">
+      <div class="btn-group-label">2. SELECCIONE EL GRADO</div>
+      <div class="btn-group" id="grado-group">
+        <!-- Los botones se generan dinámicamente -->
+      </div>
+    </div>
+
+    <!-- ETAPA -->
+    <div id="etapa-wrapper" style="display: none;">
+      <div class="btn-group-label">3. SELECCIONE LA ETAPA</div>
+      <div class="stage-grid" id="etapa-group"></div>
+    </div>
+  </div>
+
+  <!-- TARJETA PRINCIPAL -->
+  <div class="card" id="main-card" style="display: none;">
+    <div class="module-header">
+      <div class="module-info">
+        <h2 id="table-title"></h2>
+      </div>
+    </div>
+
+    <!-- RESULTADO / ENLACES -->
+    <div class="grade-links-grid" id="resultado-grid"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
