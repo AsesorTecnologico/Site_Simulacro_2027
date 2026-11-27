@@ -522,3 +522,14 @@ h1 {
     font-size: 0.95rem;
   }
 }
+
+/* Botón de acceso DIRAGE */
+.top-bar .btn-secundario.btn-dirage {
+  background: linear-gradient(135deg, #334155, #0f172a);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.28);
+  animation: none;
+}
+
+.top-bar .btn-secundario.btn-dirage:hover {
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.42);
+}
